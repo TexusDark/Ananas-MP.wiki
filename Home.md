@@ -10,5 +10,5 @@ How to install ?
 
 If you have already installed the Ananas-MP, you just change the Ananas-MP.phar by the new !
 
-## Last Version :
+Last Version :
 - Ananas-MP #2
